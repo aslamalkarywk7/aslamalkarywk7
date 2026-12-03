@@ -1,34 +1,12 @@
 /* ═══════════════════════════════════════════
-   Islam Al-Nasher — Portfolio Script
+   Islam Al-Nashar — Portfolio Script
    ═══════════════════════════════════════════ */
 
 (function () {
   "use strict";
 
   /* ─────────────────────────────────────────
-     1. DYNAMIC AGE CALCULATOR
-     ───────────────────────────────────────── */
-  const BIRTHDATE = new Date(2006, 6, 23); // Month is 0-indexed: 6 = July
-
-  function calculateAge() {
-    const now = new Date();
-    let age = now.getFullYear() - BIRTHDATE.getFullYear();
-    const monthDiff = now.getMonth() - BIRTHDATE.getMonth();
-    if (
-      monthDiff < 0 ||
-      (monthDiff === 0 && now.getDate() < BIRTHDATE.getDate())
-    ) {
-      age--;
-    }
-    return age;
-  }
-
-  const age = calculateAge();
-  const ageStatEl = document.getElementById("ageStat");
-  if (ageStatEl) ageStatEl.textContent = age;
-
-  /* ─────────────────────────────────────────
-     2. FOOTER YEAR
+     FOOTER YEAR
      ───────────────────────────────────────── */
   const yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = new Date().getFullYear();
@@ -820,13 +798,13 @@
       back_btn: "Back to Portfolio",
       download_btn: "Download PDF",
       print_btn: "Print",
-      name: "Islam Al-Nasher",
+      name: "Islam Al-Nashar",
       headline: "Full-Stack Software &amp; Systems Engineer",
       location: "Egypt",
       /* — Summary — */
       summary_heading: "Professional Summary",
       summary:
-        "A 19-year-old passionate Full-Stack Software &amp; Systems Engineer from Egypt, with self-built expertise spanning web platform development, game programming, and local AI infrastructure deployment. Experienced in designing production-grade systems using modern stacks (Node.js, React, Svelte), integrating offline LLM environments via Ollama, and contributing to open-source ecosystems \u2014 including comprehensive Arabic localization work for InvokeAI. Currently advancing toward large-scale AI agent architecture and enterprise web platform engineering.",
+        "A 20-year-old passionate Full-Stack Software &amp; Systems Engineer from Egypt, with self-built expertise spanning web platform development, game programming, and local AI infrastructure deployment. Experienced in designing production-grade systems using modern stacks (Node.js, React, Svelte), integrating offline LLM environments via Ollama, and contributing to open-source ecosystems \u2014 including comprehensive Arabic localization work for InvokeAI. Currently advancing toward large-scale AI agent architecture and enterprise web platform engineering.",
       /* — Skills — */
       skills_heading: "Technical Skills",
       skill_languages: "Programming Languages",

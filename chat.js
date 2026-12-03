@@ -23,7 +23,7 @@
       planGoal: "Plan",
       planEffort: { small: "Small", medium: "Medium", large: "Large" },
       welcome:
-        "Hi — I'm the AI assistant for Islam Al-Nasher, a Full-Stack Developer from Egypt. Ask me about his projects, his AI work, his services, his certificates, or what's new — I'll answer with real names, numbers and links.",
+        "Hi — I'm the AI assistant for Islam Al-Nashar, a Full-Stack Developer from Egypt. Ask me about his projects, his AI work, his services, his certificates, or what's new — I'll answer with real names, numbers and links.",
       placeholder: "Ask about services, ideas, or Islam's background…",
       send: "Send",
       thinking: "Thinking…",

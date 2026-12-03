@@ -1,6 +1,6 @@
 /* ═══════════════════════════════════════════
    ADVANCED ANIMATIONS SUITE
-   Islam Al-Nasher Portfolio — All Animations
+   Islam Al-Nashar Portfolio — All Animations
    ═══════════════════════════════════════════ */
 
 (function () {
@@ -156,14 +156,11 @@
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             const text = entry.target.textContent.trim();
-            if (text === "∞") return; // Skip infinity
-
-            const match = text.match(/(\d+)/);
-            if (match) {
-              const target = parseInt(match[1]);
-              animateCounter(entry.target, target);
-            }
             statsObserver.unobserve(entry.target);
+            // Only animate plain integers. Formatted values (3+, 8+4, 6.5k+,
+            // AR / EN, ∞) must stay exactly as authored in the markup.
+            if (!/^\d+$/.test(text)) return;
+            animateCounter(entry.target, parseInt(text, 10));
           }
         });
       },

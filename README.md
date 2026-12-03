@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="img/typing.svg" alt="Islam Al-Nasher — Full-Stack Developer (Next.js / TypeScript / Prisma), building web apps with AI and site hardening" width="900" />
+<img src="img/typing.svg" alt="Islam Al-Nashar — Full-Stack Developer (Next.js / TypeScript / Prisma), building web apps with AI and site hardening" width="900" />
 
 <br/>
 
@@ -115,10 +115,10 @@ Shipping Next.js apps: pipelines, containers, servers, TLS, logs and rollback.<b
 
 <strong>🖥️ Full-stack engineering</strong><br/>
 Next.js 14 App Router · TypeScript · Prisma · PostgreSQL · Tailwind — shipped in production, not tutorial exercises.<br/>
-<em>Evidence</em> → <a href="docs/full-stack.md">18 live web apps, screenshots &amp; pinned versions</a> · <a href="https://github.com/aslamalkarywk7/islam-elite-portfolio">islam-elite-portfolio</a><br/><br/>
+<em>Evidence</em> → <a href="docs/full-stack.md">18 live web apps, screenshots &amp; pinned versions</a> · <a href="https://github.com/aslamalkarywk7/opsdesk">opsdesk</a><br/><br/>
 
 <strong>🤖 AI integration (Arabic-first)</strong><br/>
-Three models and four datasets published on Hugging Face; LLMs wired into real product features — chat, content, translation.<br/>
+Eight models and four Arabic datasets on Hugging Face (~6,500 downloads total, snapshot 2026-12-03); LLMs wired into real product features — chat, content, translation.<br/>
 <em>Evidence</em> → <a href="https://huggingface.co/ISLAM-PO">huggingface.co/ISLAM-PO</a> · <a href="docs/ai-integrations.md">docs/ai-integrations.md</a><br/><br/>
 
 <strong>🌍 Open source at scale</strong><br/>
@@ -130,7 +130,7 @@ Pull requests opened into codebases owned by Microsoft and Google, with maintain
 
 <strong>🔒 Security engineering</strong><br/>
 OWASP-aware hardening applied to my own production apps — server-side validation, HttpOnly sessions, rate limiting, least privilege, dependency audits.<br/>
-<em>Evidence</em> → <a href="docs/defensive-security.md">docs/defensive-security.md</a> · <a href="https://github.com/aslamalkarywk7/AndroidReverseEngineering-Guide">AndroidReverseEngineering-Guide</a> (most-starred)<br/><br/>
+<em>Evidence</em> → <a href="docs/defensive-security.md">docs/defensive-security.md</a> · <a href="https://github.com/aslamalkarywk7/opsdesk">opsdesk</a> (role-based access &amp; audit trail)<br/><br/>
 
 <strong>🐧 DevOps &amp; delivery</strong><br/>
 Docker · GitHub Actions · Nginx · Vercel — pipelines, container images, TLS, logs and rollback.<br/>
@@ -167,14 +167,15 @@ Docker · GitHub Actions · Nginx · Vercel — pipelines, container images, TLS
 <code>PostgreSQL</code> <code>SQLite</code> <code>Tailwind CSS</code> <code>Sass</code> <code>tRPC</code> <code>Express.js</code> <code>REST APIs</code><br/>
 <code>Git</code> <code>GitHub Actions</code> <code>Docker</code> <code>Nginx</code> <code>Vercel</code> <code>Netlify</code> <code>Linux</code> <code>Bash</code><br/><br/>
 
-<strong>Data &amp; AI</strong><br/>
-<code>Python</code> <code>Pandas</code> <code>NumPy</code> <code>TensorFlow</code> <code>PyTorch</code> <code>Ollama</code> <code>LLaMA</code> <code>Qwen</code><br/>
-<code>Gemma</code> <code>LangChain</code> <code>Vector Search</code> <code>Playwright</code> <code>Puppeteer</code>
+<strong>Data &amp; AI (used in web projects)</strong><br/>
+<code>Groq API</code> <code>LangChain</code> <code>Vector Search</code> <code>Playwright</code> <code>Puppeteer</code><br/>
+<code>Python</code> <code>Pandas</code> <code>NumPy</code> <code>TensorFlow</code> <code>PyTorch</code>
 
 </td>
 <td width="48%" valign="top">
 
 <strong>Explored / familiar — not production</strong><br/>
+Local models (explored locally, not shipped): <code>Ollama</code> <code>LLaMA</code> <code>Qwen</code> <code>Gemma</code><br/>
 <code>OutSystems</code> <code>Webflow</code> <code>Power BI</code> <code>Power Automate</code> <code>ARIS</code> <code>Budibase</code> <code>Visual Basic</code> <code>AngularJS</code><br/><br/>
 
 <strong>Tools &amp; design</strong><br/>
@@ -195,12 +196,14 @@ Docker · GitHub Actions · Nginx · Vercel — pipelines, container images, TLS
 
 **Hugging Face** — [ISLAM-PO](https://huggingface.co/ISLAM-PO)
 
-| Models | Datasets |
+Live counts (2026-12-03): 397 + 9 + 74 downloads for the three most-used models; ~6,500 total across all 8 models and 4 datasets. Base models and training data are **not documented** here.
+
+| Models (8) | Datasets (4) |
 |---|---|
-| [MasryGPT-Chat-1.5B](https://huggingface.co/ISLAM-PO/MasryGPT-Chat-1.5B) — Egyptian Arabic chat | [arabic-history-and-dialects](https://huggingface.co/datasets/ISLAM-PO/arabic-history-and-dialects) |
-| [MasryGPT-Flash-Adapter](https://huggingface.co/ISLAM-PO/MasryGPT-Flash-Adapter) — lightweight LoRA | [arabic-to-code-8-langs-3m](https://huggingface.co/datasets/ISLAM-PO/arabic-to-code-8-langs-3m) |
+| [MasryGPT-Chat-1.5B](https://huggingface.co/ISLAM-PO/MasryGPT-Chat-1.5B) — Arabic-first chat | [arabic-history-and-dialects](https://huggingface.co/datasets/ISLAM-PO/arabic-history-and-dialects) |
+| [MasryGPT-Flash-Adapter](https://huggingface.co/ISLAM-PO/MasryGPT-Flash-Adapter) — lightweight adapter | [arabic-to-code-8-langs-3m](https://huggingface.co/datasets/ISLAM-PO/arabic-to-code-8-langs-3m) |
 | [Glitch-Img-1.0](https://huggingface.co/ISLAM-PO/Glitch-Img-1.0) — image generation | [documents-Egyptian-Arabic](https://huggingface.co/datasets/ISLAM-PO/documents-Egyptian-Arabic) |
-| | [arab-dialects-20-countries-3m](https://huggingface.co/datasets/ISLAM-PO/arab-dialects-20-countries-3m) |
+| unit4-agent-code · alfred-gala-agent · context-engineering-toolkit · mcp-pr-agent · LGM | [arab-dialects-20-countries-3m](https://huggingface.co/datasets/ISLAM-PO/arab-dialects-20-countries-3m) |
 
 📖 [docs/ai-integrations.md](docs/ai-integrations.md)
 
@@ -208,7 +211,7 @@ Docker · GitHub Actions · Nginx · Vercel — pipelines, container images, TLS
 
 ## 💬 This Site Has Its Own AI Assistant
 
-Bottom-right corner of the portfolio — English / العربية. It is **not** a generic chatbot: it answers from a knowledge base that lives in this repository, so it cannot invent credentials, clients or numbers.
+Bottom-right corner of the portfolio — English / العربية. It is **not** a generic chatbot: it answers from verified facts and hard rules in this repository (fixed email, fixed 3+ years, featured repositories only), and says "not documented" instead of guessing.
 
 | | |
 |---|---|
@@ -228,10 +231,16 @@ Bottom-right corner of the portfolio — English / العربية. It is **not**
 
 ## ⭐ Featured Work
 
-- **[islam-elite-portfolio](https://github.com/aslamalkarywk7/islam-elite-portfolio)** — 18 live web projects, demos included
-- **[AndroidReverseEngineering-Guide](https://github.com/aslamalkarywk7/AndroidReverseEngineering-Guide)** — ⭐ most-starred guide in the account (defensive security research)
+The repositories featured on the portfolio (and only these):
+
+- **[Souqna](https://github.com/aslamalkarywk7/souqna)** — bilingual AR/EN commerce, JWT auth, cart & coupons
+- **[Maktabi Store](https://github.com/aslamalkarywk7/maktabi-store)** — bilingual book store with live catalog import
+- **[Islam Al-Nashar Perfumes](https://github.com/aslamalkarywk7/islam-alnashar-perfumes)** — bilingual luxury perfume store
+- **[Aura Analytics](https://github.com/aslamalkarywk7/aura-analytics)** — live bilingual analytics dashboard
+- **[OpsDesk](https://github.com/aslamalkarywk7/opsdesk)** — Next.js 14 + Prisma business SaaS
 - **[TurboQuant](https://github.com/aslamalkarywk7/TurboQuant)** — lossless compression for every file type, plus a web console
-- **[Full-Stack proof page](docs/full-stack.md)** — backend + 18 sites + 65 designs, with screenshots and pinned versions
+- **[blender-mcp](https://github.com/aslamalkarywk7/blender-mcp)** — AI agents controlling Blender via MCP
+- **[Full-Stack proof page](docs/full-stack.md)** — backend + 18 sites + 80 dashboard designs, with screenshots and pinned versions
 
 ## 🌍 Open-Source Contributions
 
@@ -404,5 +413,5 @@ Some parts of this repository are generated so the site and the documentation ca
 ---
 
 <div align="center">
-<sub>© 2026 Islam Al-Nasher · Built from scratch · <a href="LICENSE">MIT License</a></sub>
+<sub>© 2026 Islam Al-Nashar · Built from scratch · <a href="LICENSE">MIT License</a></sub>
 </div>

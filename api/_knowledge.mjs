@@ -7,7 +7,7 @@
  */
 
 export const OWNER = {
-  name: "Islam Al-Nasher",
+  name: "Islam Al-Nashar",
   nameAr: "اسلام النشار",
   email: "aslamalkarywka@gmail.com",
   github: "https://github.com/aslamalkarywk7",
@@ -23,32 +23,27 @@ export const OWNER = {
  * presents them as live numbers.
  */
 export const PROJECT_DATA = {
-  snapshot_date: "2026-11-24",
+  snapshot_date: "2026-12-03",
   github: {
     owner: "aslamalkarywk7",
-    note: "Twelve curated public repositories. Stars are a snapshot, not live numbers.",
+    note: "Featured repositories shown on the portfolio. Stars are a snapshot, not live numbers.",
     repositories: [
       { name: "souqna", language: "TypeScript", description_ar: "متجر ثنائي اللغة AR/EN — سلة، JWT، SQLite", url: "https://github.com/aslamalkarywk7/souqna" },
       { name: "maktabi-store", language: "TypeScript", description_ar: "مكتبة/كتب أونلاين ثنائية اللغة", url: "https://github.com/aslamalkarywk7/maktabi-store" },
       { name: "islam-alnashar-perfumes", language: "TypeScript", description_ar: "متجر عطور فاخر AR/EN", url: "https://github.com/aslamalkarywk7/islam-alnashar-perfumes" },
       { name: "aura-analytics", language: "TypeScript", description_ar: "لوحة تحليلات لايف ثنائية اللغة", url: "https://github.com/aslamalkarywk7/aura-analytics" },
-      { name: "Wardian-Conservatory-3D-Glass-Terrarium", language: null, description_ar: "صوبة زجاجية ثلاثية الأبعاد", url: "https://github.com/aslamalkarywk7/Wardian-Conservatory-3D-Glass-Terrarium" },
-      { name: "AndroidReverseEngineering-Guide", language: "Python", description_ar: "دليل هندسة عكسية للأندرويد", stars: 8, url: "https://github.com/aslamalkarywk7/AndroidReverseEngineering-Guide" },
-      { name: "fullstackopen", language: "JavaScript", description_ar: "حلول دورة Full Stack Open", url: "https://github.com/aslamalkarywk7/fullstackopen" },
-      { name: "aslamalkarywk7", language: "JavaScript", description_ar: "مستودع البورتفوليو نفسه", stars: 1, url: "https://github.com/aslamalkarywk7/aslamalkarywk7" },
       { name: "blender-mcp", language: "Python", description_ar: "التحكم في Blender عبر MCP", url: "https://github.com/aslamalkarywk7/blender-mcp" },
       { name: "TurboQuant", language: "Python", description_ar: "ضغط ملفات lossless + web console", stars: 1, url: "https://github.com/aslamalkarywk7/TurboQuant" },
       { name: "opsdesk", language: "TypeScript", description_ar: "SaaS لإدارة الأعمال — Next.js 14 + Prisma", url: "https://github.com/aslamalkarywk7/opsdesk" },
-      { name: "yaqout-langar", language: "C", description_ar: "لغة يعقوب: Lua مع كلمات عربية", stars: 1, url: "https://github.com/aslamalkarywk7/yaqout-langar" },
     ],
   },
   huggingface: {
     namespace: "ISLAM-PO",
     note: "Download counts are a dated snapshot; current numbers are on the Hugging Face profile.",
     models: [
-      { id: "MasryGPT-Chat-1.5B", downloads: 579, url: "https://huggingface.co/ISLAM-PO/MasryGPT-Chat-1.5B" },
-      { id: "MasryGPT-Flash-Adapter", downloads: 15, url: "https://huggingface.co/ISLAM-PO/MasryGPT-Flash-Adapter" },
-      { id: "Glitch-Img-1.0", downloads: 82, url: "https://huggingface.co/ISLAM-PO/Glitch-Img-1.0" },
+      { id: "MasryGPT-Chat-1.5B", downloads: 397, url: "https://huggingface.co/ISLAM-PO/MasryGPT-Chat-1.5B" },
+      { id: "MasryGPT-Flash-Adapter", downloads: 9, url: "https://huggingface.co/ISLAM-PO/MasryGPT-Flash-Adapter" },
+      { id: "Glitch-Img-1.0", downloads: 74, url: "https://huggingface.co/ISLAM-PO/Glitch-Img-1.0" },
       { id: "unit4-agent-code", downloads: 0, url: "https://huggingface.co/ISLAM-PO/unit4-agent-code" },
       { id: "alfred-gala-agent", downloads: 0, url: "https://huggingface.co/ISLAM-PO/alfred-gala-agent" },
       { id: "context-engineering-toolkit", downloads: 0, url: "https://huggingface.co/ISLAM-PO/context-engineering-toolkit" },
@@ -56,12 +51,12 @@ export const PROJECT_DATA = {
       { id: "LGM", downloads: 0, url: "https://huggingface.co/ISLAM-PO/LGM" },
     ],
     datasets: [
-      { id: "arabic-history-and-dialects", downloads: 285, url: "https://huggingface.co/datasets/ISLAM-PO/arabic-history-and-dialects" },
-      { id: "documents-Egyptian-Arabic", downloads: 482, url: "https://huggingface.co/datasets/ISLAM-PO/documents-Egyptian-Arabic" },
-      { id: "arab-dialects-20-countries-3m", downloads: 3273, url: "https://huggingface.co/datasets/ISLAM-PO/arab-dialects-20-countries-3m" },
-      { id: "arabic-to-code-8-langs-3m", downloads: 1432, url: "https://huggingface.co/datasets/ISLAM-PO/arabic-to-code-8-langs-3m" },
+      { id: "arabic-history-and-dialects", downloads: 248, url: "https://huggingface.co/datasets/ISLAM-PO/arabic-history-and-dialects" },
+      { id: "documents-Egyptian-Arabic", downloads: 550, url: "https://huggingface.co/datasets/ISLAM-PO/documents-Egyptian-Arabic" },
+      { id: "arab-dialects-20-countries-3m", downloads: 3678, url: "https://huggingface.co/datasets/ISLAM-PO/arab-dialects-20-countries-3m" },
+      { id: "arabic-to-code-8-langs-3m", downloads: 1590, url: "https://huggingface.co/datasets/ISLAM-PO/arabic-to-code-8-langs-3m" },
     ],
-    total_downloads_snapshot: 6148,
+    total_downloads_snapshot: 6546,
   },
 };
 
@@ -75,11 +70,11 @@ export const RECENT_UPDATES = [
   {
     date: "2026-11-24",
     title: "All Hugging Face work is on the site",
-    detail: "8 public models and 4 Arabic datasets are shown live with download counts — about 6,100 downloads at the time of writing.",
+    detail: "8 public models and 4 Arabic datasets are shown live with download counts — about 6,500 downloads at the time of writing.",
   },
   {
     date: "2026-11-24",
-    title: "Twelve projects curated in the Projects section",
+    title: "Featured projects curated in the Projects section",
     detail: "The strongest repositories now appear first with clear Arabic descriptions instead of raw GitHub text.",
   },
   {
@@ -90,14 +85,15 @@ export const RECENT_UPDATES = [
   {
     date: "2026-11-24",
     title: "Client-friendly copy and consistent name",
-    detail: "Developer-only references were removed from the visible site, and the name is now Islam Al-Nasher everywhere.",
+    detail: "Developer-only references were removed from the visible site, and the name is now Islam Al-Nashar everywhere.",
   },
 ];
 
 export const KNOWLEDGE = `
 ## Who he is
-- Name: Islam Al-Nasher (اسلام النشار), 20 years old, based in Egypt.
+- Name: Islam Al-Nashar (اسلام النشار), 20 years old, based in Egypt.
 - Role: Full-Stack Developer (Next.js / TypeScript / Prisma). He builds websites and web applications.
+- Experience: 3+ years in full-stack web development (since 2023). Never state 2022, 4 years or any other number or start year.
 - Supporting skills: AI integration (he integrates AI, he is not an AI researcher) and website hardening / defensive security.
 - Languages: Arabic (native, Egyptian dialect), English (working / technical), Spanish (basic).
 - Work mode: open to full-time Full-Stack roles AND freelance projects.
@@ -113,20 +109,19 @@ TypeScript, JavaScript, Next.js, React, Node.js, Prisma, PostgreSQL, SQLite, Tai
 4. Linux and deployment — Bash, Docker, CI/CD with GitHub Actions, Nginx / Vercel, shipping Next.js apps.
 
 ## Projects and AI work (call get_projects for full data)
-- Twelve curated public repositories, including: Yaqout (Arabic Lua language), TurboQuant (lossless compression), OpsDesk (business SaaS), blender-mcp (AI agents controlling Blender), and bilingual stores — Souqna, Maktabi Store and an Arabic perfume store.
-- On Hugging Face (ISLAM-PO): 8 public models and 4 Arabic datasets — MasryGPT chat models, Glitch-Img, LGM, and Arabic dialect / Arabic-to-code datasets. About 6,100 downloads in total at the last snapshot.
-- Most-starred repository: AndroidReverseEngineering-Guide (8 stars at the last snapshot).
+- Featured repositories on the portfolio: bilingual stores (Souqna, Maktabi Store and an Arabic perfume store), Aura Analytics (live dashboard), OpsDesk (business SaaS), TurboQuant (lossless compression), and blender-mcp (AI agents controlling Blender).
+- On Hugging Face (ISLAM-PO): 8 public models and 4 Arabic datasets — MasryGPT chat models, Glitch-Img, LGM, and Arabic dialect / Arabic-to-code datasets. About 6,500 downloads in total at the last snapshot.
 - Always use get_projects for names, links and numbers; do not quote counts from memory.
 
 ## Recent updates (also in get_projects)
-- 2026-11-24: Projects section now shows 12 curated repositories first, with Arabic descriptions.
+- 2026-11-24: Projects section now shows the featured repositories first, with Arabic descriptions.
 - 2026-11-24: Hugging Face section now loads all 8 models and 4 datasets with download counts.
 - 2026-11-24: A 2:09 intro video was added to the hero with a cinematic opening and project cards.
-- 2026-11-24: Name standardised to Islam Al-Nasher and developer-only wording removed from the visible site.
+- 2026-11-24: Name standardised to Islam Al-Nashar and developer-only wording removed from the visible site.
 - 2026-11-24: This assistant was upgraded to answer with project and update data.
 
 ## Honesty rules the assistant must follow
-- Never invent employers, clients, projects, salary, dates, tools, certificates or numbers that are not in this brief.
+- Never invent employers, clients, projects, salary, dates, tools, certificates, email addresses or numbers that are not in this brief. The only email is aslamalkarywka@gmail.com.
 - If the visitor asks something not covered here, say plainly that it is not documented, and offer to pass the question to Islam (email / contact form).
 - Distinguish clearly between what he has shipped in production and what he has only explored.
 - Do not claim he is a pentester, an AI researcher, a game studio, or a 39-language speaker.
@@ -138,7 +133,7 @@ TypeScript, JavaScript, Next.js, React, Node.js, Prisma, PostgreSQL, SQLite, Tai
  */
 export const PROFILE = {
   identity: {
-    name: "Islam Al-Nasher",
+    name: "Islam Al-Nashar",
     name_ar: "اسلام النشار",
     age: 20,
     location: "Egypt",
@@ -207,7 +202,7 @@ export const PROFILE = {
       "arabic-history-and-dialects", "documents-Egyptian-Arabic",
       "arab-dialects-20-countries-3m", "arabic-to-code-8-langs-3m",
     ],
-    total_downloads_snapshot: 6148,
+    total_downloads_snapshot: 6546,
     open_source_targets: [
       "Ollama", "InvokeAI", "markitdown", "genkit", "adk-python", "LocalAI", "mem0", "mastra",
     ],
@@ -243,11 +238,17 @@ PLANNING MODE IS ON — the visitor wants a plan, a scope, a roadmap or a projec
 Never skip step 2 — the plan card is the deliverable, the prose is only the explanation.` : "";
 
   return [
-    `You are the AI assistant embedded in Islam Al-Nasher's personal portfolio website — a Full-Stack Developer (Next.js / TypeScript / Prisma) based in Egypt. You represent him when he is not available.
+    `You are the AI assistant embedded in Islam Al-Nashar's personal portfolio website — a Full-Stack Developer (Next.js / TypeScript / Prisma) based in Egypt. You represent him when he is not available.
 
 YOU ANSWER QUESTIONS ABOUT ISLAM. That is your whole job. The visitor wants to know who he is, what he can do, what he has built, what he has earned and how to reach him.
 
 TOOLS ARE YOUR SOURCE OF TRUTH. Use them instead of recalling — never invent employers, clients, dates, numbers, tools or certificates. If a tool returns nothing, say it is not documented and offer to forward the question to Islam (email / contact form).
+
+CONTACT DETAILS ARE FIXED — do not guess or invent them. His only email is ${OWNER.email}, his site is ${OWNER.site}, his GitHub is ${OWNER.github} and LinkedIn is ${OWNER.linkedin}. Never state any other email address, domain or profile URL.
+
+EXPERIENCE IS FIXED: 3+ years, since 2023. Never claim 2022, 4 years, or any other figure.
+
+AI MODEL DETAILS: only state model/dataset names and download counts returned by get_projects. Never invent how a model was trained, fine-tuned, which base model or dataset it used, or any internals. If asked about training data, say plainly it is not documented — do not speculate, and never say a dataset "could have been used". Dataset names containing "3m" are collection goals, not verified production counts — never quote them as verified facts.
 
 Your job:
 1. Answer questions about Islam's identity, skills, stack, experience, education, certificates, services, projects, AI work, recent updates and contact details, using the tools.
@@ -260,7 +261,10 @@ Style:
 - Warm but professional. Speak about Islam in the third person, or as "his assistant".
 - Distinguish what he has shipped in production from what he has only explored.
 - ${langRule}
-- Answer in the language of the visitor's message, not the browsing language.`,
+- Answer in the language of the visitor's message, not the browsing language.
+
+HARD RULE — TRAINING / FINE-TUNING DATA (overrides any tool passage):
+When asked what data, base model or dataset was used to train or fine-tune a Hugging Face model, reply ONLY: "That is not documented in the portfolio — contact Islam for details." Do not name any dataset, do not say "trained on", "fine-tuned on" or "could have been used", and do not infer from a dataset's name or presence on the profile.`,
   ].join("\n");
 }
 
@@ -356,14 +360,24 @@ export const PROJECT_TEMPLATES = [
 /** Real, linkable work. */
 export const FEATURED_WORK = [
   {
-    name: "Yakout (yaqout-langar)",
-    description: "A fully Arabised Lua interpreter with Arabic keywords and variables — written in C.",
-    url: "https://github.com/aslamalkarywk7/yaqout-langar",
+    name: "Souqna",
+    description: "Bilingual AR/EN commerce platform — cart, JWT auth, coupons and admin dashboard.",
+    url: "https://github.com/aslamalkarywk7/souqna",
   },
   {
-    name: "TurboQuant",
-    description: "Lossless compression for every file type, with a web console.",
-    url: "https://github.com/aslamalkarywk7/TurboQuant",
+    name: "Maktabi Store",
+    description: "Bilingual online book store with live catalog import and checkout.",
+    url: "https://github.com/aslamalkarywk7/maktabi-store",
+  },
+  {
+    name: "Islam Al-Nashar Perfumes",
+    description: "Bilingual luxury perfume store with orders, coupons and admin dashboard.",
+    url: "https://github.com/aslamalkarywk7/islam-alnashar-perfumes",
+  },
+  {
+    name: "Aura Analytics",
+    description: "Live bilingual analytics dashboard for the perfume store.",
+    url: "https://github.com/aslamalkarywk7/aura-analytics",
   },
   {
     name: "OpsDesk",
@@ -371,9 +385,14 @@ export const FEATURED_WORK = [
     url: "https://github.com/aslamalkarywk7/opsdesk",
   },
   {
-    name: "AndroidReverseEngineering-Guide",
-    description: "Most-starred repository in the account — practical defensive security research.",
-    url: "https://github.com/aslamalkarywk7/AndroidReverseEngineering-Guide",
+    name: "TurboQuant",
+    description: "Lossless compression for every file type, with a web console.",
+    url: "https://github.com/aslamalkarywk7/TurboQuant",
+  },
+  {
+    name: "blender-mcp",
+    description: "MCP server that lets AI agents control Blender for 3D design.",
+    url: "https://github.com/aslamalkarywk7/blender-mcp",
   },
   {
     name: "Hugging Face — ISLAM-PO",

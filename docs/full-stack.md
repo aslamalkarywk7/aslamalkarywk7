@@ -8,12 +8,12 @@
 <p align="center">
   Production web developer (Next.js / TypeScript / Prisma) — proof, not claims.
   <br>
-  Backend, 18 live sites, 65 dashboard variants: screenshots, live demos, pinned versions.
+  Backend, 18 live sites, 80 dashboard variants: screenshots, live demos, pinned versions.
 </p>
 <p align="center">
   <a href="https://opsdesk-vjez.vercel.app/"><img src="https://img.shields.io/badge/OpsDesk-LIVE-green?style=flat-square"></a>
   <a href="https://github.com/aslamalkarywk7/opsdesk/actions/workflows/ci.yml"><img src="https://img.shields.io/badge/CI-passing-green?style=flat-square"></a>
-  <a href="https://github.com/aslamalkarywk7/islam-elite-portfolio"><img src="https://img.shields.io/badge/projects-18-blue?style=flat-square"></a>
+  <a href="https://github.com/aslamalkarywk7/opsdesk"><img src="https://img.shields.io/badge/OpsDesk-featured-blue?style=flat-square"></a>
   <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square">
 </p>
 <p align="center">
@@ -27,7 +27,7 @@
   <a href="../CONTRIBUTIONS.md"><strong>Contributions</strong></a> •
   <a href="qa.md"><strong>Q&amp;A</strong></a>
 
-> **Document control** — Owner: Islam Al-Nasher • Last verified: 18 Oct 2026 • Scope: full-stack proof (backend + 18 sites + 65 designs + galleries).
+> **Document control** — Owner: Islam Al-Nashar • Last verified: 3 Dec 2026 • Scope: full-stack proof (backend + 18 sites + 80 designs + galleries).
 
 <h2 align="center">🖥️ Backend — APIs, Auth, Database</h2>
 <div align="center">
@@ -61,7 +61,7 @@ ADMIN team panel — users, request metrics, full audit trail (Live DB / Demo ba
 
 </div>
 
-<h2 align="center">🎨 Frontend — 18 Live Sites + 65 Dashboard Variants</h2>
+<h2 align="center">🎨 Frontend — 18 Live Sites + 80 Dashboard Variants</h2>
 <div align="center">
 
 **Elite portfolio**: 18 real web projects, each runnable inside the site
@@ -95,11 +95,11 @@ ADMIN team panel — users, request metrics, full audit trail (Live DB / Demo ba
   </tbody>
 </table>
 
-**OpsDesk showcase**: 65 token-driven dashboard variants (8 domains × 8 layouts + signature):
+**OpsDesk showcase**: 80 token-driven dashboard variants (8 domains × 8 layouts + signature):
 
 <br>
 
-<img src="https://raw.githubusercontent.com/aslamalkarywk7/opsdesk/main/public/screenshots/designs/all.png" width="800" alt="65 dashboard variants">
+<img src="https://raw.githubusercontent.com/aslamalkarywk7/opsdesk/main/public/screenshots/designs/all.png" width="800" alt="80 dashboard variants">
 
 </div>
 

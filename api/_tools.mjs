@@ -317,7 +317,7 @@ export const TOOLS = [
     function: {
       name: "get_projects",
       description:
-        "Verified project and update data: 12 curated GitHub repositories with Arabic descriptions, all Hugging Face models and datasets with dated download snapshots, and major portfolio updates. Use for 'what have you built', 'show your AI work', and 'what's new' questions.",
+        "Verified project and update data: the featured GitHub repositories shown on the portfolio with Arabic descriptions, all Hugging Face models and datasets with dated download snapshots, and major portfolio updates. Use for 'what have you built', 'show your AI work', and 'what's new' questions.",
       parameters: { type: "object", properties: {} },
     },
   },
@@ -348,7 +348,7 @@ export async function runTool(name, args = {}, opts = {}) {
         found: passages.length,
         passages,
         hint: passages.length
-          ? "Quote or summarise these passages; do not add facts that are not in them."
+          ? "Quote or summarise these passages; do not add facts that are not in them. These passages never authorise claims about which data or base model was used to train a Hugging Face model — do not infer any such claim."
           : "Nothing in the documentation matched — say it is not documented and offer to forward the question.",
       };
     }

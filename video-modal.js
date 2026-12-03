@@ -1,9 +1,9 @@
 (function () {
     "use strict";
 
-    const trigger = document.getElementById("hero-play");
+    const triggers = document.querySelectorAll("[data-video-open]");
     const modal = document.getElementById("video-modal");
-    if (!trigger || !modal) return;
+    if (!triggers.length || !modal) return;
 
     const player = document.getElementById("video-modal-player");
     const closeBtn = modal.querySelector(".video-modal__close");
@@ -26,7 +26,9 @@
         if (lastFocused && typeof lastFocused.focus === "function") lastFocused.focus();
     }
 
-    trigger.addEventListener("click", openModal);
+    triggers.forEach(function (trigger) {
+        trigger.addEventListener("click", openModal);
+    });
     modal.querySelectorAll("[data-video-close]").forEach(function (el) {
         el.addEventListener("click", closeModal);
     });

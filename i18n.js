@@ -12,28 +12,30 @@ const translations = {
         "nav.services": "Services",
         "nav.projects": "Projects",
         "nav.contact":  "Contact",
-        "nav.logoAria": "Home — Islam Al-Nasher aslamalkarywk7",
+        "nav.logoAria": "Home — Islam Al-Nashar aslamalkarywk7",
 
         // ── Name / metadata / image alt ───────────────────────────
-        "name":                "Islam Al-Nasher",
-        "footer.identity":     "Islam Al-Nasher — Developer",
-        "footer.identityAria": "Islam Al-Nasher — Developer — identity badge",
-        "hero.imageAlt":       "Islam Al-Nasher — Web Developer",
-        "hero.altPhoto":       "Islam Al-Nasher — portrait",
-        "footer.imageAlt":     "Islam Al-Nasher — Web & Game Developer",
-        "github.chartAlt":     "Islam Al-Nasher's GitHub Contribution Chart",
-        "github.streakAlt":    "Islam Al-Nasher's GitHub Streak Stats",
-        "github.activityAlt":  "Islam Al-Nasher's GitHub Activity Graph",
-        "contact.namePlaceholder": "Islam Al-Nasher",
-        "meta.title":          "Islam Al-Nasher — Full-Stack Developer (Next.js/TS/Prisma)",
-        "meta.description":    "Islam Al-Nasher — Full-Stack Developer (Next.js/TS/Prisma) from Egypt. I build websites & web apps, with AI integration and site hardening as supporting skills.",
-        "meta.author":         "Islam Al-Nasher",
-        "meta.ogTitle":        "Islam Al-Nasher - Full-Stack Developer (Next.js/TS/Prisma)",
+        "name":                "Islam Al-Nashar",
+        "footer.identity":     "Islam Al-Nashar — Developer",
+        "footer.identityAria": "Islam Al-Nashar — Developer — identity badge",
+        "hero.imageAlt":       "Islam Al-Nashar — Web Developer",
+        "hero.altPhoto":       "Islam Al-Nashar — portrait",
+        "footer.imageAlt":     "Islam Al-Nashar — Web & Game Developer",
+        "github.chartAlt":     "Islam Al-Nashar's GitHub Contribution Chart",
+        "github.streakAlt":    "Islam Al-Nashar's GitHub Streak Stats",
+        "github.activityAlt":  "Islam Al-Nashar's GitHub Activity Graph",
+        "contact.namePlaceholder": "Islam Al-Nashar",
+        "meta.title":          "Islam Al-Nashar — Full-Stack Developer (Next.js/TS/Prisma)",
+        "meta.description":    "Islam Al-Nashar — Full-Stack Developer (Next.js/TS/Prisma) from Egypt. I build websites & web apps, with AI integration and site hardening as supporting skills.",
+        "meta.author":         "Islam Al-Nashar",
+        "meta.ogTitle":        "Islam Al-Nashar — Full-Stack Developer (Next.js/TS/Prisma)",
+        "meta.ogSiteName":     "Islam Al-Nashar — Portfolio",
+        "meta.ogImageAlt":     "Islam Al-Nashar — Full-Stack Developer portfolio",
         "meta.ogDescription":  "Full-Stack Developer from Egypt. I build websites & web apps, with AI integration and site hardening as supporting skills.",
-        "meta.twitterTitle":   "Islam Al-Nasher - Full-Stack Developer (Next.js/TS/Prisma)",
+        "meta.twitterTitle":   "Islam Al-Nashar — Full-Stack Developer (Next.js/TS/Prisma)",
         "meta.twitterDescription": "Full-Stack Developer from Egypt. Websites & web apps, AI integration, site hardening.",
-        "meta.keywords":       "Islam Al-Nasher, Web Developer, Next.js, TypeScript, Prisma, Portfolio, Egypt, مطور ويب, برمجيات",
-        "meta.copyright":      "© 2026 Islam Al-Nasher. All rights reserved.",
+        "meta.keywords":       "Islam Al-Nashar, Web Developer, Next.js, TypeScript, Prisma, Portfolio, Egypt, مطور ويب, برمجيات",
+        "meta.copyright":      "© 2026 Islam Al-Nashar. All rights reserved.",
 
         // ── Hero ─────────────────────────────────────────────────
         "hero.greeting":  "Hi, I'm",
@@ -43,7 +45,7 @@ const translations = {
         "hero.cta2":      "Let's Talk",
         "hero.watchIntro": "Watch intro",
         "hero.playAria":  "Watch intro — watch the introduction video",
-        "video.title":    "Introduction — Islam Al-Nasher",
+        "video.title":    "Introduction — Islam Al-Nashar",
         "video.hint":     "2:09 · English subtitles burned in",
         "video.close":    "Close video",
 
@@ -66,17 +68,18 @@ const translations = {
         "work.c4.tag":   "ARABIC AI",
         "work.c4.title": "MasryGPT",
         "work.c4.body":  "General models miss the nuances of Egyptian Arabic. I trained a 1.5B chat model and adapter on Arabic datasets so the dialect is treated as a first-class language.",
-        "work.c4.metric":"579 downloads · 4 datasets",
+        "work.c4.metric":"397 downloads · 8 models & 4 datasets",
 
         // ── About ─────────────────────────────────────────────────
         "about.title":    "About Me",
-        "about.p1":       "I'm <strong>Islam Al-Nasher</strong> (اسلام النشار), a <strong>Full-Stack Developer (Next.js/TS/Prisma)</strong> from Egypt — I build websites & web apps, with AI integration and site hardening as supporting skills.",
-        "about.p2":       "Full-Stack Web Developer <strong>2023 - Present (3 years)</strong>: <strong>business sites, stores, and custom web apps</strong> — plus Arabic-first AI and website hardening. Open to full-time roles & freelance projects. MIS undergraduate, expected 2029.",
-        "about.p3":       "My focus is <strong>full-stack web development</strong> and <strong>practical AI integration</strong>. Game dev, mobile and extra languages are side interests — the work I take on is web products built to last.",
-        "about.stat1":    "Years Old",
-        "about.stat2":    "Languages",
-        "about.stat3":    "Technologies",
-        "about.stat4":    "Curiosity",
+        "about.portraitTag": "Egypt · Full-Stack Developer",
+        "about.p1":       "I'm <strong>Islam Al-Nashar</strong> — a <strong>Full-Stack Developer from Egypt</strong> working in <strong>Next.js, TypeScript and Prisma</strong>. I build complete web products: databases and APIs through to polished bilingual interfaces (Arabic RTL / English LTR), with practical AI integration and site hardening as supporting strengths.",
+        "about.p2":       "In the <strong>projects featured on this portfolio</strong> I've built bilingual commerce platforms (Souqna, Maktabi Store and a luxury perfume store), <strong>OpsDesk</strong> — a Next.js 14 + Prisma business SaaS — a live analytics dashboard, and tools like <strong>TurboQuant</strong> (lossless compression) and <strong>blender-mcp</strong> (AI-driven 3D). On Hugging Face I publish <strong>8 models and 4 Arabic datasets</strong>, including MasryGPT and million-scale dialect / Arabic-to-code corpora, with <strong>~6,500 downloads</strong> to date.",
+        "about.p3":       "My core work is <strong>full-stack web development</strong> and <strong>Arabic-first AI integration</strong>. The work I take on is web products built to last. Open to full-time roles and freelance projects.",
+        "about.stat1":    "Years of Experience",
+        "about.stat2":    "Interfaces",
+        "about.stat3":    "Models & Datasets",
+        "about.stat4":    "HF Downloads",
 
         // ── GitHub Activity ─────────────────────────────────────
         "github.heading": "GitHub Contribution Ecosystem",
@@ -151,7 +154,7 @@ const translations = {
         "contact.title":       "Get In Touch",
         "contact.subtitle":    "Open to full-time Full-Stack roles, collaborations, and freelance projects — let's build something great together.",
         "contact.email.label": "Drop an Email",
-        "contact.email.aria":  "Drop an Email aslamalkarywka@gmail.com — send email to Islam Al-Nasher",
+        "contact.email.aria":  "Drop an Email aslamalkarywka@gmail.com — send email to Islam Al-Nashar",
         "contact.socials":     "Social Hubs",
         "contact.soon":        "Coming Soon",
         "contact.form.name":   "Name",
@@ -159,7 +162,7 @@ const translations = {
         "contact.form.msg":    "Message",
         "contact.form.btn":    "Send Message",
         "contact.success":     "Opening your email app — message addressed to me, just press send!",
-        "footer.rights":       "Islam Al-Nasher. All rights reserved.",
+        "footer.rights":       "Islam Al-Nashar. All rights reserved.",
 
         // ── Section eyebrows ───────────────────────────────────
         "eyebrow.about":     "01 / PROFILE",
@@ -200,6 +203,8 @@ const translations = {
         "meta.description":    "اسلام النشار — مطور Full-Stack (Next.js/TS/Prisma) من مصر. أبني مواقع وتطبيقات ويب، مع تكامل الذكاء الاصطناعي وتقوية الحماية كمهارات مساندة.",
         "meta.author":         "اسلام النشار",
         "meta.ogTitle":        "اسلام النشار — مطور Full-Stack (Next.js/TS/Prisma)",
+        "meta.ogSiteName":     "اسلام النشار — بورتفوليو",
+        "meta.ogImageAlt":     "اسلام النشار — مطور Full-Stack",
         "meta.ogDescription":  "مطور Full-Stack من مصر. أبني مواقع وتطبيقات ويب، مع تكامل الذكاء الاصطناعي وتقوية الحماية.",
         "meta.twitterTitle":   "اسلام النشار — مطور Full-Stack (Next.js/TS/Prisma)",
         "meta.twitterDescription": "مطور Full-Stack من مصر. مواقع وتطبيقات ويب، ذكاء اصطناعي، وتقوية حماية.",
@@ -237,17 +242,18 @@ const translations = {
         "work.c4.tag":   "ذكاء اصطناعي عربي",
         "work.c4.title": "MasryGPT",
         "work.c4.body":  "الموديلات العامة بيفوّتوا تفاصيل المصرية. درّبت موديل محادثة 1.5B ومحول على بيانات عربية عشان اللهجة تبقى لغة أساسية مش استثناء.",
-        "work.c4.metric":"579 تحميل · 4 داتاسيتس",
+        "work.c4.metric":"397 تحميل · 8 نماذج و4 داتاسيتس",
 
         // ── About ─────────────────────────────────────────────────
         "about.title":    "عنّي",
-        "about.p1":       "أنا <strong>اسلام النشار</strong>، <strong>مطوّر Full-Stack (Next.js/TS/Prisma)</strong> من مصر — أبني مواقع وتطبيقات ويب، مع تكامل AI وتقوية الحماية كمهارات مساندة.",
-        "about.p2":       "مطور Full-Stack <strong>2023 - الحاضر (3 سنوات)</strong>: <strong>مواقع شركات ومتاجر وتطبيقات مخصصة</strong> — مع AI عربي أولاً وتقوية المواقع. متاح للوظائف بدوام كامل والمشاريع الحرة. طالب في نظم المعلومات الإدارية، من المتوقع التخرج سنة 2029.",
-        "about.p3":       "تركيزي على <strong>تطوير الويب الشامل</strong> و<strong>تكامل AI عملي</strong>. تطوير الألعاب والموبايل واللغات الإضافية اهتمامات جانبية — والخدمات اللي أقدّمها هي منتجات ويب تُبنى لتدوم.",
-        "about.stat1":    "سنة عمر",
-        "about.stat2":    "لغات برمجية",
-        "about.stat3":    "تقنيات",
-        "about.stat4":    "فضول لا حدود له",
+        "about.portraitTag": "مصر · مطور Full-Stack",
+        "about.p1":       "أنا <strong>اسلام النشار</strong> — <strong>مطوّر Full-Stack من مصر</strong> أعمل بـ <strong>Next.js وTypeScript وPrisma</strong>. أبني منتجات ويب كاملة: من قواعد البيانات والـ APIs إلى واجهات مصقولة ثنائية اللغة (عربي RTL / إنجليزي LTR)، مع تكامل عملي للذكاء الاصطناعي وتقوية حماية المواقع كمهارات مساندة.",
+        "about.p2":       "في <strong>المشاريع المعروضة في هذا البورتفوليو</strong> بنيت منصات تجارة ثنائية اللغة (سوقنا، مكتبتي، ومتجر عطور فاخر)، و<strong>OpsDesk</strong> — منصة أعمال بـ Next.js 14 وPrisma — ولوحة تحليلات لايف، وأدوات مثل <strong>TurboQuant</strong> للضغط بدون فقدان و<strong>blender-mcp</strong> للتحكم في Blender بالذكاء الاصطناعي. على Hugging Face أنشر <strong>8 نماذج و4 مجموعات بيانات عربية</strong>، منها MasryGPT ومجموعات لهجات وأكواد عربية بملايين الأمثلة، بأكثر من <strong>6,500 تحميل</strong> حتى الآن.",
+        "about.p3":       "تركيزي على <strong>تطوير الويب الشامل</strong> و<strong>تكامل الذكاء الاصطناعي عربياً</strong>. وما أعمل عليه فعلياً هو منتجات ويب تُبنى لتدوم. متاح لوظائف بدوام كامل ومشاريع حرة.",
+        "about.stat1":    "سنوات خبرة",
+        "about.stat2":    "واجهات",
+        "about.stat3":    "نموذج ومجموعة بيانات",
+        "about.stat4":    "تحميل على HF",
 
         // ── GitHub Activity ─────────────────────────────────────
         "github.heading": "نشاط GitHub",
@@ -418,8 +424,14 @@ function applyLanguage(lang) {
     setLink("hreflang-en", enUrl);
     setLink("hreflang-ar", arUrl);
     setLink("hreflang-x-default", enUrl);
+    // Open Graph locales must be mirrored: each language advertises itself
+    // as the primary locale and the other one as its alternate.
+    const localeCode = { en: "en_US", ar: "ar_EG" };
+    const otherLang = lang === "ar" ? "en" : "ar";
     const ogLocale = document.getElementById("og-locale");
-    if (ogLocale) ogLocale.content = lang === "ar" ? "ar_EG" : "en_US";
+    if (ogLocale) ogLocale.content = localeCode[lang];
+    const ogLocaleAlternate = document.getElementById("og-locale-alternate");
+    if (ogLocaleAlternate) ogLocaleAlternate.content = localeCode[otherLang];
     const ogUrl = document.getElementById("og-url");
     if (ogUrl) ogUrl.content = lang === "ar" ? arUrl : enUrl;
 
