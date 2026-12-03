@@ -118,7 +118,7 @@ Next.js 14 App Router · TypeScript · Prisma · PostgreSQL · Tailwind — ship
 <em>Evidence</em> → <a href="docs/full-stack.md">18 live web apps, screenshots &amp; pinned versions</a> · <a href="https://github.com/aslamalkarywk7/opsdesk">opsdesk</a><br/><br/>
 
 <strong>🤖 AI integration (Arabic-first)</strong><br/>
-Eight models and four Arabic datasets on Hugging Face (~6,500 downloads total, snapshot 2026-12-03); LLMs wired into real product features — chat, content, translation.<br/>
+Eight models and four Arabic datasets on Hugging Face (over 6,000 downloads total, snapshot 2026-12-03); LLMs wired into real product features — chat, content, translation.<br/>
 <em>Evidence</em> → <a href="https://huggingface.co/ISLAM-PO">huggingface.co/ISLAM-PO</a> · <a href="docs/ai-integrations.md">docs/ai-integrations.md</a><br/><br/>
 
 <strong>🌍 Open source at scale</strong><br/>
@@ -196,7 +196,7 @@ Local models (explored locally, not shipped): <code>Ollama</code> <code>LLaMA</c
 
 **Hugging Face** — [ISLAM-PO](https://huggingface.co/ISLAM-PO)
 
-Live counts (2026-12-03): 397 + 9 + 74 downloads for the three most-used models; ~6,500 total across all 8 models and 4 datasets. Base models and training data are **not documented** here.
+Live counts (2026-12-03): 397 + 9 + 74 downloads for the three most-used models; over 6,000 total across all 8 models and 4 datasets. Base models and training data are **not documented** here.
 
 | Models (8) | Datasets (4) |
 |---|---|

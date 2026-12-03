@@ -70,7 +70,7 @@ export const RECENT_UPDATES = [
   {
     date: "2026-11-24",
     title: "All Hugging Face work is on the site",
-    detail: "8 public models and 4 Arabic datasets are shown live with download counts — about 6,500 downloads at the time of writing.",
+    detail: "8 public models and 4 Arabic datasets are shown live with download counts — over 6,000 downloads at the time of writing.",
   },
   {
     date: "2026-11-24",
@@ -110,7 +110,7 @@ TypeScript, JavaScript, Next.js, React, Node.js, Prisma, PostgreSQL, SQLite, Tai
 
 ## Projects and AI work (call get_projects for full data)
 - Featured repositories on the portfolio: bilingual stores (Souqna, Maktabi Store and an Arabic perfume store), Aura Analytics (live dashboard), OpsDesk (business SaaS), TurboQuant (lossless compression), and blender-mcp (AI agents controlling Blender).
-- On Hugging Face (ISLAM-PO): 8 public models and 4 Arabic datasets — MasryGPT chat models, Glitch-Img, LGM, and Arabic dialect / Arabic-to-code datasets. About 6,500 downloads in total at the last snapshot.
+- On Hugging Face (ISLAM-PO): 8 public models and 4 Arabic datasets — MasryGPT chat models, Glitch-Img, LGM, and Arabic dialect / Arabic-to-code datasets. Over 6,000 downloads in total at the last snapshot.
 - Always use get_projects for names, links and numbers; do not quote counts from memory.
 
 ## Recent updates (also in get_projects)

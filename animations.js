@@ -157,7 +157,7 @@
           if (entry.isIntersecting) {
             const text = entry.target.textContent.trim();
             statsObserver.unobserve(entry.target);
-            // Only animate plain integers. Formatted values (3+, 8+4, 6.5k+,
+            // Only animate plain integers. Formatted values (3+, 8+4, 6k+,
             // AR / EN, ∞) must stay exactly as authored in the markup.
             if (!/^\d+$/.test(text)) return;
             animateCounter(entry.target, parseInt(text, 10));

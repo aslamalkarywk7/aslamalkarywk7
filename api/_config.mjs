@@ -12,7 +12,7 @@
  *                         numbers (and the plan-mode button in the chat).
  *
  * Flip it here and restart the server. The browser learns the active scope
- * from GET /api/config, so no client change is needed.
+ * from GET /api/chat, so no client change is needed.
  *
  * The MCP server (mcp/server.mjs) is the owner's own client and always gets
  * the complete tool set — it passes `{ scope: "full" }` explicitly.

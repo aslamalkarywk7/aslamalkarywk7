@@ -86,7 +86,7 @@ export const SCOPE = "personal";   // "personal" | "full"
 | **`personal`** (default) | `get_profile`, `list_certificates`, `get_services`, `get_featured_work`, `get_contact_channels`, `search_portfolio_docs` | ✕ (button removed) | Answers **questions about Islam** — identity, stack, experience, education, certificates, services, work, contact |
 | **`full`** | all nine (+ `get_project_templates`, `get_live_github_stats`, `record_plan`) | ✓ | Adds project planning, deliverable project templates and live GitHub numbers |
 
-Switching is one line + a restart. The browser asks the server what is enabled (`GET /api/config`) and hides the plan-mode button and the planning suggestion chip when it is off — no client change needed.
+Switching is one line + a restart. The browser asks the server what is enabled (`GET /api/chat`) and hides the plan-mode button and the planning suggestion chip when it is off — no client change needed.
 
 A tool that is not in the active scope is not offered to the model, and if a call for it somehow arrives the executor refuses it with `tool_not_available`.
 
