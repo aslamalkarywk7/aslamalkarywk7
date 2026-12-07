@@ -19,7 +19,7 @@
 | 1:18 – 1:32 | TurboQuant console → Blender MCP | I also ship tools: **TurboQuant** for lossless compression, and a **Blender MCP** server that lets AI drive 3D design. |
 | 1:32 – 1:50 | Hugging Face profile, models and datasets | On Hugging Face I publish **8 models and 4 Arabic datasets** — from MasryGPT to million-scale dialect and Arabic-to-code corpora. Together they've passed over **6,000 downloads**. |
 | 1:50 – 2:02 | Portrait, calm reveal | My focus is full-stack web development and **Arabic-first AI integration**. Website hardening is a supporting skill I apply to my own products. |
-| 2:02 – 2:09 | Email and domain card | Open to full-time roles and freelance projects. Islam Al-Nashar — **islam-alnasher.is-a.dev**. Let's build something that lasts. |
+| 2:02 – 2:09 | Email and domain card | Open to full-time roles and freelance projects. Islam Al-Nashar — **islam-alnashar.dev**. Let's build something that lasts. |
 
 **On-screen text (EN):**
 `Islam Al-Nashar · Full-Stack Developer · Egypt · Next.js / TypeScript / Prisma · AR-first AI`
@@ -38,7 +38,7 @@
 | 1:18 – 1:32 | وحدة TurboQuant ← Blender MCP | وبني أدوات زي **TurboQuant** للضغط بدون فقدان، وسيرفر **Blender MCP** اللي بيسمح للذكاء الاصطناعي يتحكم في التصميم ثلاثي الأبعاد. |
 | 1:32 – 1:50 | ملف Hugging Face، النماذج ومجموعات البيانات | على Hugging Face أنشر **8 نماذج و4 مجموعات بيانات عربية** — من MasryGPT لمجموعات لهجات وأكواد عربية بملايين الأمثلة. وصلوا معاً لأكثر من **6,000 تحميل**. |
 | 1:50 – 2:02 | صورة شخصية، ظهور هادئ | تركيزي على تطوير الويب الشامل وتكامل الذكاء الاصطناعي عربياً. وتقوية حماية المواقع مهارة مساندة بطبقها على منتجاتي. |
-| 2:02 – 2:09 | بطاقة البريد والنطاق | متاح لوظائف بدوام كامل ومشاريع حرة. اسلام النشار — **islam-alnasher.is-a.dev**. لنبني حاجة تدوم. |
+| 2:02 – 2:09 | بطاقة البريد والنطاق | متاح لوظائف بدوام كامل ومشاريع حرة. اسلام النشار — **islam-alnashar.dev**. لنبني حاجة تدوم. |
 
 **نص على الشاشة (AR):**
 `اسلام النشار · مطور Full-Stack · مصر · Next.js / TypeScript / Prisma · ذكاء اصطناعي عربي أولاً`

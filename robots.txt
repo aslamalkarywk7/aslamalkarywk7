@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://islam-alnasher.is-a.dev/sitemap.xml
+Sitemap: https://islam-alnashar.dev/sitemap.xml
