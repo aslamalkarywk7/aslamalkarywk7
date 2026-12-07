@@ -1045,6 +1045,14 @@ ol {
     color: var(--accent-l);
 }
 
+/* Sub-section heading (Profiles & Datasets inside Open Source Impact) */
+.subsection__title {
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: var(--white);
+    margin: 64px 0 10px;
+}
+
 /* Academies & Courses We Trust — monochrome logo strip */
 .academies {
     border-top: 1px solid var(--border);

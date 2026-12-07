@@ -257,13 +257,40 @@
             </div>
         </section>
 
-        <!-- ═══════════════ PROFILES & DATASETS ═══════════════ -->
-        <section class="profiles section" id="profiles" aria-label="Profiles and datasets">
+
+
+        <!-- ═══════════════ OPEN SOURCE IMPACT ═══════════════ -->
+        <!-- Cards are rendered dynamically from the GitHub PR Search API -->
+        <section class="oss-impact section" id="oss-impact" aria-label="Open Source Contributions">
             <div class="container">
-                <span class="section__eyebrow" data-i18n="eyebrow.profiles">02 / AI WORK</span>
-                <h2 class="section__title reveal" data-i18n="profiles.title">Profiles &amp; Datasets</h2>
+                <span class="section__eyebrow" data-i18n="eyebrow.oss">02 / OPEN SOURCE</span>
+                <h2 class="section__title reveal" data-i18n="oss.title">Open Source Impact</h2>
+                <p class="section__subtitle reveal" data-i18n="oss.subtitle">Real pull requests fetched live from the GitHub API — every card links directly to the actual contribution.</p>
+                <!-- oss-cards is populated entirely by script.js -->
+                <div class="oss-grid" id="oss-cards" role="list" aria-live="polite" aria-label="Open source contributions list">
+                    <!-- ── Skeleton placeholders (replaced by JS) ──── -->
+                    <div class="oss-card oss-card--skel" aria-hidden="true">
+                        <div class="oss-skel oss-skel--title"></div>
+                        <div class="oss-skel oss-skel--sub"></div>
+                        <div class="oss-skel oss-skel--body"></div>
+                        <div class="oss-skel oss-skel--body short"></div>
+                    </div>
+                    <div class="oss-card oss-card--skel" aria-hidden="true">
+                        <div class="oss-skel oss-skel--title"></div>
+                        <div class="oss-skel oss-skel--sub"></div>
+                        <div class="oss-skel oss-skel--body"></div>
+                        <div class="oss-skel oss-skel--body short"></div>
+                    </div>
+                    <div class="oss-card oss-card--skel" aria-hidden="true">
+                        <div class="oss-skel oss-skel--title"></div>
+                        <div class="oss-skel oss-skel--sub"></div>
+                        <div class="oss-skel oss-skel--body"></div>
+                        <div class="oss-skel oss-skel--body short"></div>
+                    </div>
+                </div>
+                <h3 class="subsection__title reveal" data-i18n="profiles.title">Profiles &amp; Datasets</h3>
                 <p class="section__subtitle reveal" data-i18n="profiles.subtitle">My AI work on Hugging Face — Arabic-first models and datasets, loaded live from the source.</p>
-                <div class="reveal" style="display:grid;gap:16px">
+<div class="reveal" style="display:grid;gap:16px">
                     <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center">
                         <a href="https://huggingface.co/ISLAM-PO" target="_blank" rel="noopener" class="btn btn--primary">Hugging Face — ISLAM-PO</a>
                         <a href="https://islam-alnashar.dev/" target="_blank" rel="noopener" class="btn btn--secondary">Portfolio</a>
@@ -299,42 +326,10 @@
             </div>
         </section>
 
-        <!-- ═══════════════ OPEN SOURCE IMPACT ═══════════════ -->
-        <!-- Cards are rendered dynamically from the GitHub PR Search API -->
-        <section class="oss-impact section" id="oss-impact" aria-label="Open Source Contributions">
-            <div class="container">
-                <span class="section__eyebrow" data-i18n="eyebrow.oss">03 / OPEN SOURCE</span>
-                <h2 class="section__title reveal" data-i18n="oss.title">Open Source Impact</h2>
-                <p class="section__subtitle reveal" data-i18n="oss.subtitle">Real pull requests fetched live from the GitHub API — every card links directly to the actual contribution.</p>
-                <!-- oss-cards is populated entirely by script.js -->
-                <div class="oss-grid" id="oss-cards" role="list" aria-live="polite" aria-label="Open source contributions list">
-                    <!-- ── Skeleton placeholders (replaced by JS) ──── -->
-                    <div class="oss-card oss-card--skel" aria-hidden="true">
-                        <div class="oss-skel oss-skel--title"></div>
-                        <div class="oss-skel oss-skel--sub"></div>
-                        <div class="oss-skel oss-skel--body"></div>
-                        <div class="oss-skel oss-skel--body short"></div>
-                    </div>
-                    <div class="oss-card oss-card--skel" aria-hidden="true">
-                        <div class="oss-skel oss-skel--title"></div>
-                        <div class="oss-skel oss-skel--sub"></div>
-                        <div class="oss-skel oss-skel--body"></div>
-                        <div class="oss-skel oss-skel--body short"></div>
-                    </div>
-                    <div class="oss-card oss-card--skel" aria-hidden="true">
-                        <div class="oss-skel oss-skel--title"></div>
-                        <div class="oss-skel oss-skel--sub"></div>
-                        <div class="oss-skel oss-skel--body"></div>
-                        <div class="oss-skel oss-skel--body short"></div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
         <!-- ═══════════════ SKILLS ═══════════════ -->
         <section class="skills section" id="skills" aria-label="Technical skills">
             <div class="container">
-                <span class="section__eyebrow" data-i18n="eyebrow.skills">04 / CAPABILITIES</span>
+                <span class="section__eyebrow" data-i18n="eyebrow.skills">03 / CAPABILITIES</span>
                 <h2 class="section__title reveal" data-i18n="skills.title">Tech Stack</h2>
                 <p class="section__subtitle reveal" data-i18n="skills.subtitle">Production web stack first. Everything else is clearly marked as explored — my focus is shipping reliable products.</p>
                 <p class="section__subtitle reveal" style="font-size:13px">Production: TypeScript, JavaScript, Next.js, React, Node.js, Prisma, PostgreSQL/SQLite, Tailwind • <a href="https://github.com/aslamalkarywk7/aslamalkarywk7/tree/main/docs">Full breakdown on GitHub ↗</a></p>
@@ -969,7 +964,7 @@
         <!-- ═══════════════ ACADEMIES & COURSES WE TRUST ═══════════════ -->
         <section class="academies section" id="academies" aria-label="Trusted academies and courses">
             <div class="container">
-                <span class="section__eyebrow" data-i18n="eyebrow.academies">05 / TRUSTED LEARNING</span>
+                <span class="section__eyebrow" data-i18n="eyebrow.academies">04 / TRUSTED LEARNING</span>
                 <h2 class="section__title reveal" data-i18n="academies.title">Academies &amp; Courses We Trust</h2>
                 <p class="section__subtitle reveal" data-i18n="academies.subtitle">The universities and learning platforms behind my verified certificates below.</p>
                 <div class="academies__strip">
