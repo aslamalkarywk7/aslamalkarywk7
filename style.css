@@ -1045,6 +1045,83 @@ ol {
     color: var(--accent-l);
 }
 
+/* Academies & Courses We Trust */
+.academies {
+    border-top: 1px solid var(--border);
+    padding-top: 80px;
+}
+.academies__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 18px;
+    margin-top: 34px;
+}
+.academy-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+    transition:
+        border-color var(--transition),
+        transform var(--transition),
+        box-shadow var(--transition);
+}
+.academy-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-5px);
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.4);
+}
+.academy-card__logo {
+    width: 58px;
+    height: 58px;
+    flex-shrink: 0;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 1rem;
+    color: #fff;
+    background: linear-gradient(135deg, var(--accent), var(--accent-l));
+}
+.academy-card--helsinki .academy-card__logo {
+    background: linear-gradient(135deg, #0b2a5b, #2b6cb0);
+}
+.academy-card--freecodecamp .academy-card__logo {
+    background: linear-gradient(135deg, #0a7d42, #22c55e);
+    font-size: 0.95rem;
+}
+.academy-card--kaggle .academy-card__logo {
+    background: linear-gradient(135deg, #0369a1, #38bdf8);
+}
+.academy-card--huggingface .academy-card__logo {
+    background: linear-gradient(135deg, #f59e0b, #facc15);
+    color: #3a2a00;
+}
+.academy-card--googlecloud .academy-card__logo {
+    background: linear-gradient(135deg, #4285f4, #ea4335);
+}
+.academy-card--simplilearn .academy-card__logo {
+    background: linear-gradient(135deg, #1e40af, #60a5fa);
+}
+.academy-card--openmoocs .academy-card__logo {
+    background: linear-gradient(135deg, #334155, #64748b);
+}
+.academy-card__name {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--white);
+}
+.academy-card__note {
+    font-size: 0.8rem;
+    color: var(--text-dim);
+    line-height: 1.55;
+    margin-top: 3px;
+}
+
 /* Featured Ads */
 .ads {
     border-top: 1px solid var(--border);
