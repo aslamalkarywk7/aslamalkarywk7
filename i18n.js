@@ -46,7 +46,7 @@ const translations = {
         "hero.watchIntro": "Watch intro",
         "hero.playAria":  "Watch intro — watch the introduction video",
         "video.title":    "Introduction — Islam Al-Nashar",
-        "video.hint":     "2:09 · English subtitles burned in",
+        "video.hint":     "2:15 · English subtitles burned in",
         "video.close":    "Close video",
 
         // ── Selected work ─────────────────────────────────────────────
@@ -220,7 +220,7 @@ const translations = {
         "hero.watchIntro": "شاهد التعريف",
         "hero.playAria":  "شاهد التعريف — فيديو التعريف",
         "video.title":    "فيديو التعريف — اسلام النشار",
-        "video.hint":     "2:09 · ترجمة إنجليزية مدمجة",
+        "video.hint":     "1:23 · تعليق صوتي عربي + ترجمة عربية",
         "video.close":    "إغلاق الفيديو",
 
         // ── Selected work ─────────────────────────────────────────────
