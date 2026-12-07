@@ -1141,6 +1141,14 @@
             </div>
         </section>
 
+        <!-- Ad slot: leaderboard (activated by ad-platform.js when AdSense is configured) -->
+        <div class="container">
+            <div class="ad-slot" data-ad-slot-key="leaderboard" aria-label="Advertisement">
+                <span class="ad-slot__label" data-i18n="ads.badge">Ad</span>
+                <div class="ad-slot__unit"></div>
+            </div>
+        </div>
+
         <!-- ═══════════════ FEATURED ADS ═══════════════ -->
         <section class="ads section" id="ads" aria-label="Featured ads">
             <div class="container">
@@ -1159,6 +1167,14 @@
                 </div>
             </div>
         </section>
+
+        <!-- Ad slot: in-article (activated by ad-platform.js when AdSense is configured) -->
+        <div class="container">
+            <div class="ad-slot" data-ad-slot-key="inArticle" aria-label="Advertisement">
+                <span class="ad-slot__label" data-i18n="ads.badge">Ad</span>
+                <div class="ad-slot__unit"></div>
+            </div>
+        </div>
     </main>
 
     <!-- ═══════════════ FOOTER / CONTACT HUB ═══════════════ -->
@@ -1342,6 +1358,7 @@
     <script src="animations.js" defer></script>
     <script src="i18n.js" defer></script>
     <script src="ads.js" defer></script>
+    <script src="ad-platform.js" defer></script>
     <script src="video-modal.js" defer></script>
     <script type="module" src="certificates.js"></script>
     <!-- AI assistant: set window.PORTFOLIO_CHAT_ENDPOINT when the API is hosted
