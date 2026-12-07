@@ -1045,81 +1045,68 @@ ol {
     color: var(--accent-l);
 }
 
-/* Academies & Courses We Trust */
+/* Academies & Courses We Trust — monochrome logo strip */
 .academies {
     border-top: 1px solid var(--border);
     padding-top: 80px;
 }
-.academies__grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-    gap: 18px;
-    margin-top: 34px;
-}
-.academy-card {
+.academies__strip {
     display: flex;
-    align-items: center;
-    gap: 16px;
-    background: var(--bg-card);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    padding: 20px;
-    transition:
-        border-color var(--transition),
-        transform var(--transition),
-        box-shadow var(--transition);
-}
-.academy-card:hover {
-    border-color: var(--accent);
-    transform: translateY(-5px);
-    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.4);
-}
-.academy-card__logo {
-    width: 58px;
-    height: 58px;
-    flex-shrink: 0;
-    border-radius: 14px;
-    display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: center;
-    font-weight: 800;
-    font-size: 1rem;
-    color: #fff;
-    background: linear-gradient(135deg, var(--accent), var(--accent-l));
+    gap: 28px 48px;
+    margin-top: 38px;
 }
-.academy-card--helsinki .academy-card__logo {
-    background: linear-gradient(135deg, #0b2a5b, #2b6cb0);
-}
-.academy-card--freecodecamp .academy-card__logo {
-    background: linear-gradient(135deg, #0a7d42, #22c55e);
-    font-size: 0.95rem;
-}
-.academy-card--kaggle .academy-card__logo {
-    background: linear-gradient(135deg, #0369a1, #38bdf8);
-}
-.academy-card--huggingface .academy-card__logo {
-    background: linear-gradient(135deg, #f59e0b, #facc15);
-    color: #3a2a00;
-}
-.academy-card--googlecloud .academy-card__logo {
-    background: linear-gradient(135deg, #4285f4, #ea4335);
-}
-.academy-card--simplilearn .academy-card__logo {
-    background: linear-gradient(135deg, #1e40af, #60a5fa);
-}
-.academy-card--openmoocs .academy-card__logo {
-    background: linear-gradient(135deg, #334155, #64748b);
-}
-.academy-card__name {
-    font-size: 1rem;
+.academy-logo {
+    color: var(--text-dim);
+    opacity: 0.72;
+    font-size: 1.18rem;
     font-weight: 700;
+    line-height: 1;
+    white-space: nowrap;
+    transition:
+        opacity var(--transition),
+        color var(--transition);
+}
+.academy-logo:hover {
+    opacity: 1;
     color: var(--white);
 }
-.academy-card__note {
-    font-size: 0.8rem;
-    color: var(--text-dim);
-    line-height: 1.55;
-    margin-top: 3px;
+.academy-logo--helsinki {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 600;
+    font-size: 1.08rem;
+    letter-spacing: 0.01em;
+}
+.academy-logo--freecodecamp {
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+.academy-logo--kaggle {
+    font-weight: 900;
+    font-style: italic;
+    letter-spacing: -0.03em;
+}
+.academy-logo--huggingface {
+    font-weight: 700;
+}
+.academy-logo--googlecloud {
+    font-weight: 500;
+    letter-spacing: -0.01em;
+}
+.academy-logo--simplilearn {
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+.academy-logo--oneroadmap {
+    font-weight: 700;
+}
+.academy-logo--openmoocs {
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
 }
 
 /* Featured Ads */
