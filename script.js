@@ -482,6 +482,53 @@
   fetchHFProjects();
 
   /* ───────────────────────────────────────
+     7c. DEV.TO ARTICLES & RESEARCH
+     ─────────────────────────────────────── */
+  const DEVTO_USERNAME = "islam_alnashera_19f64a4e";
+
+  function devtoChip(article) {
+    const a = document.createElement("a");
+    a.className = "hf-item";
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    a.href = article.url;
+
+    const title = document.createElement("span");
+    title.textContent = article.title;
+    a.appendChild(title);
+
+    const published = article.published_at ? new Date(article.published_at) : null;
+    if (published && !isNaN(published.getTime())) {
+      const stat = document.createElement("span");
+      stat.className = "hf-stat";
+      stat.textContent = published.toLocaleDateString("en-US", { month: "short", year: "numeric" });
+      a.appendChild(stat);
+    }
+    return a;
+  }
+
+  async function fetchDevtoArticles() {
+    const list = document.getElementById("devto-articles");
+    const count = document.getElementById("devto-count");
+    if (!list) return;
+    try {
+      const res = await fetch(
+        `https://dev.to/api/articles?username=${DEVTO_USERNAME}&per_page=12`
+      );
+      if (!res.ok) throw new Error(`dev.to: ${res.status}`);
+      const items = await res.json();
+      if (!Array.isArray(items) || items.length === 0) throw new Error("dev.to empty");
+
+      list.innerHTML = "";
+      items.slice(0, 6).forEach((article) => list.appendChild(devtoChip(article)));
+      if (count) count.textContent = `${items.length} articles`;
+    } catch (err) {
+      console.warn("dev.to fetch failed:", err.message);
+    }
+  }
+  fetchDevtoArticles();
+
+  /* ───────────────────────────────────────
      7c. SKILL EVIDENCE (replaces self-rated dots)
      ─────────────────────────────────────── */
   const SKILL_EVIDENCE = {
