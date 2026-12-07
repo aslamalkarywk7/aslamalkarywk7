@@ -126,6 +126,7 @@
                 <a href="#certificates" class="nav__link" data-i18n="nav.certificates">Certificates</a>
                 <a href="#services" class="nav__link" data-i18n="nav.services">Services</a>
                 <a href="#projects" class="nav__link" data-i18n="nav.projects">Projects</a>
+                <a href="#ads" class="nav__link" data-i18n="nav.ads">Ads</a>
                 <a href="#contact" class="nav__link" data-i18n="nav.contact">Contact</a>
             </nav>
             <div class="nav__actions">
@@ -1139,6 +1140,25 @@
                 </div>
             </div>
         </section>
+
+        <!-- ═══════════════ FEATURED ADS ═══════════════ -->
+        <section class="ads section" id="ads" aria-label="Featured ads">
+            <div class="container">
+                <span class="section__eyebrow" data-i18n="eyebrow.ads">08 / ADS</span>
+                <h2 class="section__title reveal" data-i18n="ads.title">Featured Ads</h2>
+                <p class="section__subtitle reveal" data-i18n="ads.subtitle">Hand-picked tools and products in AI, software, apps and games — nothing else.</p>
+                <div class="ads__filters" role="group" aria-label="Ad categories">
+                    <button type="button" class="ads-filter" data-ad-filter="all" data-i18n="ads.all" aria-pressed="true">All</button>
+                    <button type="button" class="ads-filter" data-ad-filter="ai" data-i18n="ads.ai" aria-pressed="false">AI Tools</button>
+                    <button type="button" class="ads-filter" data-ad-filter="software" data-i18n="ads.software" aria-pressed="false">Software</button>
+                    <button type="button" class="ads-filter" data-ad-filter="apps" data-i18n="ads.apps" aria-pressed="false">Apps</button>
+                    <button type="button" class="ads-filter" data-ad-filter="games" data-i18n="ads.games" aria-pressed="false">Games</button>
+                </div>
+                <div class="ads__grid" id="ads-grid">
+                    <!-- Rendered by ads.js -->
+                </div>
+            </div>
+        </section>
     </main>
 
     <!-- ═══════════════ FOOTER / CONTACT HUB ═══════════════ -->
@@ -1321,6 +1341,7 @@
     <script src="script.js" defer></script>
     <script src="animations.js" defer></script>
     <script src="i18n.js" defer></script>
+    <script src="ads.js" defer></script>
     <script src="video-modal.js" defer></script>
     <script type="module" src="certificates.js"></script>
     <!-- AI assistant: set window.PORTFOLIO_CHAT_ENDPOINT when the API is hosted
